@@ -1,0 +1,28 @@
+{
+  "inputs": {
+    "benchmark.py": "2828bba654fc16dc7c97abbbda998c3752a3a24a14349c0d8d32388ad8d746c4",
+    "splits.json": "215d05d3dca5a05992124d559e91a75ee9b3c34a3ab4a0d8a4f4a77124eedad9",
+    "elf3_flat.xml": "f2a71d2d13ae9260e68ff6dad1262cb0864118f5bac5b15c444c03f76b73316c",
+    "env.py": "aa7f4fccfb0967b5c8574b7e670f491b85f417f710f9816228bb68fb253af76e",
+    "perturbations.py": "316fc4f017ead32a91cc5fc3c3f844ffaab8f1704e1893578ea862d4519be8f6",
+    "telemetry.py": "ecd7d4fef27eedd084548711b27fd58b8b0db67933dcfc9ab7f8680f570e4fc0",
+    "mujoco": "3.11.0",
+    "numpy": "1.26.4",
+    "elf3_joint_limits": "be167fe9bab8ec323d2f6c8835f58706e6d50f62addbcc06c3b6fcafe7bb5ec5"
+  },
+  "suite_sha256": "6f079d862b7368727db9868dc3a6c1edcc3fbf787e1100cbd30aa78848ee5980",
+  "command_limits": [
+    [
+      -0.5,
+      0.8
+    ],
+    [
+      -0.4,
+      0.4
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ]
+}
